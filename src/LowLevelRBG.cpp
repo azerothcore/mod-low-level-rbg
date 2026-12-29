@@ -11,6 +11,7 @@
 #include "LFGMgr.h"
 #include "Player.h"
 #include "ScriptMgr.h"
+#include "WorldConfig.h"
 
 using namespace Acore::ChatCommands;
 
